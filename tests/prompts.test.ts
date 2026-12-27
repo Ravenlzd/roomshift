@@ -1,0 +1,3 @@
+import {describe,expect,it} from "vitest";
+import {buildTransformationPrompt} from "../lib/ai/prompts";
+describe("transformation prompt",()=>{it("includes selected aesthetic",()=>{const p=buildTransformationPrompt("Japandi","Bedroom");expect(p).toContain("Japandi");expect(p).toContain("Bedroom");});it("preserves architectural constraints",()=>{const p=buildTransformationPrompt("Minimalist","Living room");expect(p).toContain("Preserve all windows");expect(p).toContain("camera viewpoint");});it("caps user direction",()=>{const p=buildTransformationPrompt("Cozy","Bedroom","A".repeat(5000));expect(p).not.toContain("A".repeat(1001));});});

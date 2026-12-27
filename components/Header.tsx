@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Header(){return <header className="site-header"><Link href="/" className="brand">ROOMSHIFT<span>®</span></Link><nav className="desktop-nav"><Link href="/#styles">Styles</Link><Link href="/#how-it-works">How it works</Link><Link href="/#pricing">Pricing</Link></nav><Link href="/studio" className="header-cta">Open studio <span>↗</span></Link></header>;}
